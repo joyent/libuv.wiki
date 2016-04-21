@@ -4,10 +4,11 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
+* [Emitter.io](http://emitter.io) Distributed pub/sub service
 * [Julia](http://julialang.org/) runtime
 * [Kestrel] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
-* [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
+* [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 * [Neovim](http://neovim.org/): A major refactor of Vim.
@@ -19,7 +20,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
-* [Emitter.io](http://emitter.io) Distributed pub/sub service
 
 ### Bindings
 * Ruby
