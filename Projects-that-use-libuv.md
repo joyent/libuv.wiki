@@ -37,6 +37,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
 * C#
+   * [NetUV](http://github.com/StormHub/NetUV)
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
 * Perl 5
    * [UV](https://metacpan.org/pod/UV)
