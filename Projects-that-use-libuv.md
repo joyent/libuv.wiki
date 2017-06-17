@@ -6,7 +6,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [Emitter.io](http://emitter.io) Distributed pub/sub service
 * [Julia](http://julialang.org/) runtime
-* [Kestrel] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
+* [Kestrel](https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
